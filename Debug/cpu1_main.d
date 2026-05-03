@@ -324,3 +324,9 @@ cpu1_main.o :	"E:\\infineon_project\\E04_pwm_demo\\libraries\\zf_components\seek
 "E:\\infineon_project\\E04_pwm_demo\\libraries\\zf_components\seekfree_assistant.h" :
 cpu1_main.o :	"E:\\infineon_project\\E04_pwm_demo\\libraries\\zf_components\seekfree_assistant_interface.h"
 "E:\\infineon_project\\E04_pwm_demo\\libraries\\zf_components\seekfree_assistant_interface.h" :
+cpu1_main.o :	"E:\\infineon_project\\E04_pwm_demo\\code\motor_control.h"
+"E:\\infineon_project\\E04_pwm_demo\\code\motor_control.h" :
+cpu1_main.o :	"E:\\infineon_project\\E04_pwm_demo\\libraries\\zf_common\zf_common_headfile.h"
+"E:\\infineon_project\\E04_pwm_demo\\libraries\\zf_common\zf_common_headfile.h" :
+cpu1_main.o :	"E:\\infineon_project\\E04_pwm_demo\\code\encoder_speed.h"
+"E:\\infineon_project\\E04_pwm_demo\\code\encoder_speed.h" :
