@@ -171,7 +171,7 @@ void encoder_clear_count (encoder_index_enum encoder_n)
 //-------------------------------------------------------------------------------------------------------------------
 void encoder_quad_init (encoder_index_enum encoder_n, encoder_channel1_enum ch1_pin, encoder_channel2_enum ch2_pin)
 {
-//    zf_assert(encoder_n <= TIM4_ENCODER);    // 完全正交采集仅 TIM2 TIM3 TIM4支持 如果在这里报错 可以尝试使用下面的方向初始化encoder_dir_init
+    zf_assert(encoder_n <= TIM4_ENCODER);    // 完全正交采集仅 TIM2 TIM3 TIM4支持 如果在这里报错 可以尝试使用下面的方向初始化encoder_dir_init
 
     IfxGpt12_enableModule(&MODULE_GPT120);
     IfxGpt12_setGpt1BlockPrescaler(&MODULE_GPT120, IfxGpt12_Gpt1BlockPrescaler_4);

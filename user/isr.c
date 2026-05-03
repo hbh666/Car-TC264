@@ -35,6 +35,12 @@
 
 #include "isr_config.h"
 #include "isr.h"
+#include "motor_control.h"
+#include "pi_uart.h"
+#include "zf_driver_encoder.h"
+
+extern speedcontroller speed;
+extern PIDController pid;
 
 // 对于TC系列默认是不支持中断嵌套的，希望支持中断嵌套需要在中断内使用 interrupt_global_enable(0); 来开启中断嵌套
 // 简单点说实际上进入中断后TC系列的硬件自动调用了 interrupt_global_disable(); 来拒绝响应任何的中断，因此需要我们自己手动调用 interrupt_global_enable(0); 来开启中断的响应。
@@ -43,11 +49,18 @@
 IFX_INTERRUPT(cc60_pit_ch0_isr, 0, CCU6_0_CH0_ISR_PRIORITY)
 {
     interrupt_global_enable(0);                     // 开启中断嵌套
+    int16 count = encoder_get_count(TIM4_ENCODER);
+    printf("%d\r\n", count);
+    encoder_clear_count(TIM4_ENCODER);
+    pid_calculate_callback(count, &speed, &pid);
     pit_clear_flag(CCU60_CH0);
 
 
 
+
+
 }
+
 
 
 IFX_INTERRUPT(cc60_pit_ch1_isr, 0, CCU6_0_CH1_ISR_PRIORITY)
@@ -194,11 +207,18 @@ IFX_INTERRUPT(uart1_tx_isr, 0, UART1_TX_INT_PRIO)
 
 
 }
-IFX_INTERRUPT(uart1_rx_isr, 0, UART1_RX_INT_PRIO)
-{
-    interrupt_global_enable(0);                     // 开启中断嵌套
-    camera_uart_handler();                          // 摄像头参数配置统一回调函数
-}
+//IFX_INTERRUPT(uart1_rx_isr, 0, UART1_RX_INT_PRIO)
+//{
+//    gpio_toggle_level(P15_1);  // 进入中断就翻转
+//    interrupt_global_enable(0);                     // 开启中断嵌套
+//    camera_uart_handler();                          // 摄像头参数配置统一回调函数
+////        uint8 data = uart_read_byte(UART_1);
+////
+////        uart1_recv_callback(&data, 1);
+////        gpio_toggle_level (P15_1);
+//    gpio_toggle_level(P20_9);
+//
+//}
 
 // 串口2默认连接到无线转串口模块
 IFX_INTERRUPT(uart2_tx_isr, 0, UART2_TX_INT_PRIO)
@@ -231,7 +251,7 @@ IFX_INTERRUPT(uart3_rx_isr, 0, UART3_RX_INT_PRIO)
     interrupt_global_enable(0);                     // 开启中断嵌套
     gnss_uart_callback();                            // GPS串口回调函数
 
-    uart3_receive_callback();
+
 
 
 
@@ -258,3 +278,6 @@ IFX_INTERRUPT(uart3_er_isr, 0, UART3_ER_INT_PRIO)
     interrupt_global_enable(0);                     // 开启中断嵌套
     IfxAsclin_Asc_isrError(&uart3_handle);
 }
+
+
+

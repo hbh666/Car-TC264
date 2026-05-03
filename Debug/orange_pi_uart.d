@@ -324,7 +324,7 @@ orange_pi_uart.o :	"E:\\infineon_project\\E04_pwm_demo\\libraries\\zf_components
 "E:\\infineon_project\\E04_pwm_demo\\libraries\\zf_components\seekfree_assistant.h" :
 orange_pi_uart.o :	"E:\\infineon_project\\E04_pwm_demo\\libraries\\zf_components\seekfree_assistant_interface.h"
 "E:\\infineon_project\\E04_pwm_demo\\libraries\\zf_components\seekfree_assistant_interface.h" :
-orange_pi_uart.o :	"..\code\orange_pi_uart .h"
-"..\code\orange_pi_uart .h" :
+orange_pi_uart.o :	..\code\orange_pi_uart.h
+..\code\orange_pi_uart.h :
 orange_pi_uart.o :	"E:\\infineon_project\\E04_pwm_demo\\libraries\\zf_common\zf_common_headfile.h"
 "E:\\infineon_project\\E04_pwm_demo\\libraries\\zf_common\zf_common_headfile.h" :

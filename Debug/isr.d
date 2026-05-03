@@ -326,3 +326,11 @@ isr.o :	"E:\\infineon_project\\E04_pwm_demo\\libraries\\zf_components\seekfree_a
 "E:\\infineon_project\\E04_pwm_demo\\libraries\\zf_components\seekfree_assistant.h" :
 isr.o :	"E:\\infineon_project\\E04_pwm_demo\\libraries\\zf_components\seekfree_assistant_interface.h"
 "E:\\infineon_project\\E04_pwm_demo\\libraries\\zf_components\seekfree_assistant_interface.h" :
+isr.o :	"E:\\infineon_project\\E04_pwm_demo\\code\motor_control.h"
+"E:\\infineon_project\\E04_pwm_demo\\code\motor_control.h" :
+isr.o :	"E:\\infineon_project\\E04_pwm_demo\\libraries\\zf_common\zf_common_headfile.h"
+"E:\\infineon_project\\E04_pwm_demo\\libraries\\zf_common\zf_common_headfile.h" :
+isr.o :	"E:\\infineon_project\\E04_pwm_demo\\code\encoder_speed.h"
+"E:\\infineon_project\\E04_pwm_demo\\code\encoder_speed.h" :
+isr.o :	"E:\\infineon_project\\E04_pwm_demo\\code\pi_uart.h"
+"E:\\infineon_project\\E04_pwm_demo\\code\pi_uart.h" :
