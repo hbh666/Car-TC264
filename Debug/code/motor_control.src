@@ -1,6 +1,6 @@
 	; Module start
 	.compiler_version	"TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler v1.1r8 Build 22011964"
-	.compiler_invocation	"ctc -f cc58956a --dep-file=motor_control.d -c99 --fp-model=3cflnrSTz -D__CPU__=tc26xb -D__CPU_TC26XB__ --core=tc1.6.x --fp-model=+float -D__CPU__=tc26xb -IE:\\\\infineon_project\\\\E04_pwm_demo -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\code -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Configurations -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Infra -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore\\\\Compilers -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B\\\\_Reg -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Service -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If\\\\Ccu6If -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\StdIf -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Bsp -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Math -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\_Utilities -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Asc -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6 -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Timer -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\CStart -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Irq -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Dma -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12 -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\IncrEnc -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\Pwm -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\SpiMaster -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Adc -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Impl -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib\\\\DataHandling -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_PinMap -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\zf_common -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\zf_components -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\zf_device -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\zf_driver -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\user -g2 -w544 -w557 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2004 -o code/motor_control.src ../code/motor_control.c"
+	.compiler_invocation	"ctc -f cc69696a --dep-file=motor_control.d -c99 --fp-model=3cflnrSTz -D__CPU__=tc26xb -D__CPU_TC26XB__ --core=tc1.6.x --fp-model=+float -D__CPU__=tc26xb -IE:\\\\infineon_project\\\\E04_pwm_demo -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\code -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Configurations -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Infra -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore\\\\Compilers -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC26B\\\\_Reg -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Service -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If\\\\Ccu6If -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\StdIf -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Bsp -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Math -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\_Utilities -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Asc -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Asclin\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6 -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Ccu6\\\\Timer -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\CStart -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Irq -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Cpu\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Dma -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Dma\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Flash\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12 -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\IncrEnc -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gpt12\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Atom\\\\Pwm -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Gtm\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Mtu\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Port\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\SpiMaster -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Qspi\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Scu\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Src\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Stm\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Adc -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\Vadc\\\\Std -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Impl -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_Lib\\\\DataHandling -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC26B\\\\Tricore\\\\_PinMap -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\zf_common -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\zf_components -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\zf_device -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\libraries\\\\zf_driver -IE:\\\\infineon_project\\\\E04_pwm_demo\\\\user -g2 -w544 -w557 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2004 -o code/motor_control.src ../code/motor_control.c"
 	.compiler_name		"ctc"
 	;source	'../code/motor_control.c'
 
@@ -256,14 +256,24 @@ __coder_Init_function_end:
 ; Function coder_Get
 .L26:
 coder_Get:	.type	func
+	mov.u	d15,#39322
+	addih	d15,d15,#16025
+.L247:
 	mov	d4,#2
 	call	encoder_get_count
-.L247:
-	itof	d15,d2
+.L248:
+	itof	d0,d2
+.L249:
+	mov	d1,#13107
+	addih	d1,d1,#16179
+.L250:
+	mul.f	d0,d0,d1
 .L132:
+	madd.f	d15,d0,d15,d15
+.L251:
 	mov	d4,#2
 	call	encoder_clear_count
-.L248:
+.L252:
 	mov	d2,d15
 .L133:
 	j	.L7
@@ -286,16 +296,16 @@ __coder_Get_function_end:
 encoder_calculate_Speed:	.type	func
 	mov	d4,#2
 	call	encoder_get_count
-.L253:
+.L257:
 	itof	d15,d2
 .L134:
 	movh	d0,#16928
-.L254:
+.L258:
 	div.f	d15,d15,d0
 .L135:
 	mov	d4,#2
 	call	encoder_clear_count
-.L255:
+.L259:
 	mov	d2,d15
 .L136:
 	j	.L8
@@ -317,19 +327,19 @@ __encoder_calculate_Speed_function_end:
 .L30:
 servo_Init:	.type	func
 	mov	d4,#63
-.L260:
+.L264:
 	mov	d5,#50
-.L261:
+.L265:
 	mov	d6,#750
 	call	pwm_init
-.L262:
+.L266:
 	mov	d4,#500
 	call	system_delay_ms
-.L263:
+.L267:
 	movh.a	a4,#@his(.1.str)
 	lea	a4,[a4]@los(.1.str)
 	call	printf
-.L264:
+.L268:
 	ret
 .L123:
 	
@@ -347,43 +357,43 @@ __servo_Init_function_end:
 .L32:
 set_servo_angle:	.type	func
 	movh	d15,#16988
-.L269:
+.L273:
 	cmp.f	d15,d4,d15
 	extr.u	d15,d15,#0,#1
-.L270:
+.L274:
 	jeq	d15,#0,.L9
-.L271:
+.L275:
 	movh	d4,#16988
 .L9:
 	movh	d15,#17146
-.L272:
+.L276:
 	cmp.f	d15,d4,d15
 	extr.u	d15,d15,#2,#1
-.L273:
+.L277:
 	jeq	d15,#0,.L10
-.L274:
+.L278:
 	movh	d4,#17146
 .L10:
 	movh	d15,#16988
-.L275:
-	sub.f	d15,d4,d15
-.L276:
-	movh	d0,#17036
-.L277:
-	div.f	d15,d15,d0
-.L278:
-	movh	d0,#17530
 .L279:
-	movh	d1,#17274
+	sub.f	d15,d4,d15
 .L280:
-	madd.f	d15,d1,d15,d0
+	movh	d0,#17036
 .L281:
+	div.f	d15,d15,d0
+.L282:
+	movh	d0,#17530
+.L283:
+	movh	d1,#17274
+.L284:
+	madd.f	d15,d1,d15,d0
+.L285:
 	ftoiz	d5,d15
 .L138:
 	mov	d15,#1250
-.L282:
+.L286:
 	jge	d15,d5,.L11
-.L283:
+.L287:
 	mov	d5,#1250
 .L11:
 	j	.L12
@@ -20671,16 +20681,24 @@ encoder_data_dir:	.type	object
 	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
 	.byte	'../code/motor_control.c',0,0,0,0,0
 .L246:
-	.byte	5,44,7,0,5,2
+	.byte	5,25,7,0,5,2
 	.word	.L26
-	.byte	3,207,0,1,5,19,9
+	.byte	3,207,0,1,5,47,9
 	.half	.L247-.L26
+	.byte	1,5,46,9
+	.half	.L248-.L247
+	.byte	1,5,58,9
+	.half	.L249-.L248
+	.byte	1,5,57,9
+	.half	.L250-.L249
+	.byte	1,5,28,9
+	.half	.L132-.L250
 	.byte	1,5,25,9
-	.half	.L132-.L247
+	.half	.L251-.L132
 	.byte	3,1,1,5,5,9
-	.half	.L248-.L132
+	.half	.L252-.L251
 	.byte	3,1,1,5,1,9
-	.half	.L7-.L248
+	.half	.L7-.L252
 	.byte	3,1,1,7,9
 	.half	.L73-.L7
 	.byte	0,1,1
@@ -20724,32 +20742,32 @@ encoder_data_dir:	.type	object
 	.sdecl	'.debug_line',debug,cluster('encoder_calculate_Speed')
 	.sect	'.debug_line'
 .L76:
-	.word	.L250-.L249
-.L249:
+	.word	.L254-.L253
+.L253:
 	.half	3
-	.word	.L252-.L251
-.L251:
+	.word	.L256-.L255
+.L255:
 	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
 	.byte	'../code/motor_control.c',0,0,0,0,0
-.L252:
+.L256:
 	.byte	5,50,7,0,5,2
 	.word	.L28
 	.byte	3,215,0,1,5,25,9
-	.half	.L253-.L28
+	.half	.L257-.L28
 	.byte	1,5,64,9
-	.half	.L134-.L253
+	.half	.L134-.L257
 	.byte	3,3,1,5,35,9
-	.half	.L254-.L134
+	.half	.L258-.L134
 	.byte	1,5,25,9
-	.half	.L135-.L254
+	.half	.L135-.L258
 	.byte	3,3,1,5,5,9
-	.half	.L255-.L135
+	.half	.L259-.L135
 	.byte	3,2,1,5,1,9
-	.half	.L8-.L255
+	.half	.L8-.L259
 	.byte	3,1,1,7,9
 	.half	.L78-.L8
 	.byte	0,1,1
-.L250:
+.L254:
 	.sdecl	'.debug_ranges',debug,cluster('encoder_calculate_Speed')
 	.sect	'.debug_ranges'
 .L77:
@@ -20781,30 +20799,30 @@ encoder_data_dir:	.type	object
 	.sdecl	'.debug_line',debug,cluster('servo_Init')
 	.sect	'.debug_line'
 .L81:
-	.word	.L257-.L256
-.L256:
+	.word	.L261-.L260
+.L260:
 	.half	3
-	.word	.L259-.L258
-.L258:
+	.word	.L263-.L262
+.L262:
 	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
 	.byte	'../code/motor_control.c',0,0,0,0,0
-.L259:
+.L263:
 	.byte	5,14,7,0,5,2
 	.word	.L30
 	.byte	3,230,0,1,5,31,9
-	.half	.L260-.L30
+	.half	.L264-.L30
 	.byte	1,5,35,9
-	.half	.L261-.L260
+	.half	.L265-.L264
 	.byte	1,5,21,9
-	.half	.L262-.L261
+	.half	.L266-.L265
 	.byte	3,1,1,5,12,9
-	.half	.L263-.L262
+	.half	.L267-.L266
 	.byte	3,1,1,5,1,9
-	.half	.L264-.L263
+	.half	.L268-.L267
 	.byte	3,1,1,7,9
-	.half	.L83-.L264
+	.half	.L83-.L268
 	.byte	0,1,1
-.L257:
+.L261:
 	.sdecl	'.debug_ranges',debug,cluster('servo_Init')
 	.sect	'.debug_ranges'
 .L82:
@@ -20845,54 +20863,54 @@ encoder_data_dir:	.type	object
 	.sdecl	'.debug_line',debug,cluster('set_servo_angle')
 	.sect	'.debug_line'
 .L86:
-	.word	.L266-.L265
-.L265:
+	.word	.L270-.L269
+.L269:
 	.half	3
-	.word	.L268-.L267
-.L267:
+	.word	.L272-.L271
+.L271:
 	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
 	.byte	'../code/motor_control.c',0,0,0,0,0
-.L268:
+.L272:
 	.byte	5,16,7,0,5,2
 	.word	.L32
 	.byte	3,239,0,1,5,14,9
-	.half	.L269-.L32
+	.half	.L273-.L32
 	.byte	1,5,5,9
-	.half	.L270-.L269
-	.byte	1,5,28,7,9
-	.half	.L271-.L270
-	.byte	1,5,16,9
-	.half	.L9-.L271
-	.byte	3,1,1,5,14,9
-	.half	.L272-.L9
-	.byte	1,5,5,9
-	.half	.L273-.L272
-	.byte	1,5,29,7,9
 	.half	.L274-.L273
-	.byte	1,5,39,9
-	.half	.L10-.L274
-	.byte	3,4,1,5,37,9
-	.half	.L275-.L10
-	.byte	1,5,48,9
-	.half	.L276-.L275
-	.byte	1,5,46,9
-	.half	.L277-.L276
-	.byte	1,5,56,9
-	.half	.L278-.L277
-	.byte	1,5,21,9
-	.half	.L279-.L278
-	.byte	1,5,28,9
-	.half	.L280-.L279
-	.byte	1,5,15,9
-	.half	.L281-.L280
-	.byte	1,5,14,9
-	.half	.L138-.L281
-	.byte	3,3,1,5,5,9
-	.half	.L282-.L138
-	.byte	1,5,34,7,9
-	.half	.L283-.L282
+	.byte	1,5,28,7,9
+	.half	.L275-.L274
+	.byte	1,5,16,9
+	.half	.L9-.L275
+	.byte	3,1,1,5,14,9
+	.half	.L276-.L9
 	.byte	1,5,5,9
-	.half	.L11-.L283
+	.half	.L277-.L276
+	.byte	1,5,29,7,9
+	.half	.L278-.L277
+	.byte	1,5,39,9
+	.half	.L10-.L278
+	.byte	3,4,1,5,37,9
+	.half	.L279-.L10
+	.byte	1,5,48,9
+	.half	.L280-.L279
+	.byte	1,5,46,9
+	.half	.L281-.L280
+	.byte	1,5,56,9
+	.half	.L282-.L281
+	.byte	1,5,21,9
+	.half	.L283-.L282
+	.byte	1,5,28,9
+	.half	.L284-.L283
+	.byte	1,5,15,9
+	.half	.L285-.L284
+	.byte	1,5,14,9
+	.half	.L138-.L285
+	.byte	3,3,1,5,5,9
+	.half	.L286-.L138
+	.byte	1,5,34,7,9
+	.half	.L287-.L286
+	.byte	1,5,5,9
+	.half	.L11-.L287
 	.byte	3,1,1,5,33,9
 	.half	.L137-.L11
 	.byte	1,5,18,9
@@ -20904,7 +20922,7 @@ encoder_data_dir:	.type	object
 	.byte	3,1,1,7,9
 	.half	.L88-.L140
 	.byte	0,1,1
-.L266:
+.L270:
 	.sdecl	'.debug_ranges',debug,cluster('set_servo_angle')
 	.sect	'.debug_ranges'
 .L87:
@@ -21144,7 +21162,7 @@ encoder_data_dir:	.type	object
 	.word	0,0
 	.sdecl	'.debug_frame',debug
 	.sect	'.debug_frame'
-.L284:
+.L288:
 	.word	48
 	.word	-1
 	.byte	3,0,2,1,27,12,26,0,8,26,8,27,8,30,8,29,8,28,8,16,8,17,8,24,8,25,8,31,8,32,8,33,8,34,8,35,8,36,8,37,8,38
@@ -21152,43 +21170,43 @@ encoder_data_dir:	.type	object
 	.sdecl	'.debug_frame',debug,cluster('PID_Init')
 	.sect	'.debug_frame'
 	.word	24
-	.word	.L284,.L16,.L93-.L16
+	.word	.L288,.L16,.L93-.L16
 	.byte	8,18,8,19,8,21,8,22,8,23,0,0
 	.sdecl	'.debug_frame',debug,cluster('PID_Update')
 	.sect	'.debug_frame'
 	.word	24
-	.word	.L284,.L18,.L100-.L18
+	.word	.L288,.L18,.L100-.L18
 	.byte	8,18,8,19,8,21,8,22,8,23,0,0
 	.sdecl	'.debug_frame',debug,cluster('DRV8701_init')
 	.sect	'.debug_frame'
 	.word	12
-	.word	.L284,.L20,.L114-.L20
+	.word	.L288,.L20,.L114-.L20
 	.sdecl	'.debug_frame',debug,cluster('DRV8701_ctrl')
 	.sect	'.debug_frame'
 	.word	12
-	.word	.L284,.L22,.L115-.L22
+	.word	.L288,.L22,.L115-.L22
 	.sdecl	'.debug_frame',debug,cluster('coder_Init')
 	.sect	'.debug_frame'
 	.word	12
-	.word	.L284,.L24,.L117-.L24
+	.word	.L288,.L24,.L117-.L24
 	.sdecl	'.debug_frame',debug,cluster('coder_Get')
 	.sect	'.debug_frame'
 	.word	12
-	.word	.L284,.L26,.L118-.L26
+	.word	.L288,.L26,.L118-.L26
 	.sdecl	'.debug_frame',debug,cluster('encoder_calculate_Speed')
 	.sect	'.debug_frame'
 	.word	12
-	.word	.L284,.L28,.L120-.L28
+	.word	.L288,.L28,.L120-.L28
 	.sdecl	'.debug_frame',debug,cluster('servo_Init')
 	.sect	'.debug_frame'
 	.word	12
-	.word	.L284,.L30,.L123-.L30
+	.word	.L288,.L30,.L123-.L30
 	.sdecl	'.debug_frame',debug,cluster('set_servo_angle')
 	.sect	'.debug_frame'
 	.word	12
-	.word	.L284,.L32,.L124-.L32
+	.word	.L288,.L32,.L124-.L32
 	.sdecl	'.debug_frame',debug,cluster('pid_calculate_callback')
 	.sect	'.debug_frame'
 	.word	12
-	.word	.L284,.L34,.L104-.L34
+	.word	.L288,.L34,.L104-.L34
 	; Module end

@@ -69,8 +69,8 @@ void DRV8701_ctrl(float speed)
 //±àÂëÆ÷³õÊ¼»¯
 void coder_Init(void)
 {
-    //encoder_quad_init(ENCODER_3, ENCODER_3_A, ENCODER_3_B);
-    encoder_dir_init(ENCODER_3,ENCODER_3_B , ENCODER_3_A);
+    encoder_quad_init(ENCODER_3, ENCODER_3_A, ENCODER_3_B);
+   // encoder_dir_init(ENCODER_3,ENCODER_3_B , ENCODER_3_A);
     //encoder_clear_count(ENCODER_3);
 }
 

@@ -41,6 +41,10 @@
 
 extern speedcontroller speed;
 extern PIDController pid;
+float buffer[5] = {0};
+int idx = 0;
+float sum = 0;
+int full = 0;
 
 // 对于TC系列默认是不支持中断嵌套的，希望支持中断嵌套需要在中断内使用 interrupt_global_enable(0); 来开启中断嵌套
 // 简单点说实际上进入中断后TC系列的硬件自动调用了 interrupt_global_disable(); 来拒绝响应任何的中断，因此需要我们自己手动调用 interrupt_global_enable(0); 来开启中断的响应。
@@ -50,16 +54,24 @@ IFX_INTERRUPT(cc60_pit_ch0_isr, 0, CCU6_0_CH0_ISR_PRIORITY)
 {
     interrupt_global_enable(0);                     // 开启中断嵌套
     int16 count = encoder_get_count(TIM4_ENCODER);
-    printf("%d\r\n", count);
     encoder_clear_count(TIM4_ENCODER);
+//    printf("%d\r\n",count);
     pid_calculate_callback(count, &speed, &pid);
+//    float rps = (float)count/(500*4*0.01f);
+//
+//    sum = sum - buffer[idx] + rps;
+//    buffer[idx] = rps;
+//    idx = (idx+1) % 5;
+//    if(full < 5 ) {
+//        full++;
+//    }else{
+//        speed.rel_speed = sum / 5.0f;
+//               // pid_calculate_callback(count, &speed, &pid);
+//                //printf("%f", speed.rel_speed);
+//    }
     pit_clear_flag(CCU60_CH0);
-
-
-
-
-
 }
+
 
 
 
